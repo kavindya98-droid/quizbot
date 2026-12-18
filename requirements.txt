@@ -1,11 +1,23 @@
-pypdf
-fastapi
+# LLM & LangChain
 langchain
+langchain-core
 langchain-community
 langchain-text-splitters
-langchain-openai
 langchain-groq
-faiss-cpu
-python-dotenv
 langchain-google-genai
+langchain-openrouter
+groq
+
+# RAG, Vector Store & PDF Processing
+faiss-cpu
+pypdf
+
+# API & Web UI
+fastapi
+uvicorn
+python-multipart
 streamlit
+
+# HTTP & Utilities
+requests
+python-dotenv
